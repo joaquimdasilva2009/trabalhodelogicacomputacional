@@ -1,0 +1,37 @@
+ALGORITMO Calculadora
+VARIAVEIS
+  num1, num2 : REAL
+  operacao : CARACTERE
+  resultado : REAL
+
+INICIO
+  EXIBIR "--- Calculadora Básica ---"
+  EXIBIR "Digite o primeiro número: "
+  LER num1
+
+  EXIBIR "Digite o segundo número: "
+  LER num2
+
+  EXIBIR "Digite a operação (+, -, *, /): "
+  LER operacao
+
+  SE operacao IGUAL A '+' ENTAO
+    resultado = num1 + num2
+  SENAO SE operacao IGUAL A '-' ENTAO
+    resultado = num1 - num2
+  SENAO SE operacao IGUAL A '*' ENTAO
+    resultado = num1 * num2
+  SENAO SE operacao IGUAL A '/' ENTAO
+    SE num2 DIFERENTE DE 0 ENTAO
+      resultado = num1 / num2
+    SENAO
+      EXIBIR "Erro: Divisão por zero não é permitida."
+      RETORNAR
+    FIM SE
+  SENAO
+    EXIBIR "Operação inválida."
+    RETORNAR
+  FIM SE
+
+  EXIBIR "O resultado é: ", resultado
+FIM
